@@ -65,7 +65,7 @@ git clone https://github.com/Susmitv/Gig-Task
 
 2. Open the project folder.
 
-cd gigtask
+cd Gig-Task
 
 3. Install the required packages.
 
